@@ -1,0 +1,2 @@
+# porker
+geminiのポーカーを置くWEBサーバとして
