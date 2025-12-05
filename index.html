@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Poker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <header>
+            <h1>VIDEO POKER</h1>
+            <div class="stats">
+                <div class="stat-box">CREDITS: <span id="credits">1000</span></div>
+                <div class="stat-box">BET: <span id="bet">1</span></div>
+                <div class="stat-box">WIN: <span id="win">0</span></div>
+            </div>
+        </header>
+
+        <div class="message-area" id="message">GOOD LUCK!</div>
+
+        <div class="cards-container" id="cards-container">
+            <!-- Cards will be inserted here by JS -->
+            <div class="card-slot"></div>
+            <div class="card-slot"></div>
+            <div class="card-slot"></div>
+            <div class="card-slot"></div>
+            <div class="card-slot"></div>
+        </div>
+
+        <div class="controls">
+            <button id="bet-btn" class="btn">BET ONE</button>
+            <button id="deal-btn" class="btn primary">DEAL</button>
+        </div>
+
+        <div class="paytable">
+            <div class="pay-row"><span>ROYAL FLUSH</span><span>800</span></div>
+            <div class="pay-row"><span>STRAIGHT FLUSH</span><span>50</span></div>
+            <div class="pay-row"><span>FOUR OF A KIND</span><span>25</span></div>
+            <div class="pay-row"><span>FULL HOUSE</span><span>9</span></div>
+            <div class="pay-row"><span>FLUSH</span><span>6</span></div>
+            <div class="pay-row"><span>STRAIGHT</span><span>4</span></div>
+            <div class="pay-row"><span>THREE OF A KIND</span><span>3</span></div>
+            <div class="pay-row"><span>TWO PAIR</span><span>2</span></div>
+            <div class="pay-row"><span>JACKS OR BETTER</span><span>1</span></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
